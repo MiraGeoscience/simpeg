@@ -21,7 +21,7 @@ jobs:
       package-name: 'mira-simpeg'
       python-version: '3.12'
       source-repo-names: '["public-noremote-conda-dev"]'
-      conda-channels: '["conda-forge"]'
+      conda-channels: '["https://repo.prefix.dev/conda-forge"]'
       publish-repo-names: '["public-noremote-conda-dev"]'
       build-experimental: true
     secrets:
